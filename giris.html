@@ -1,0 +1,1249 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/tr-jsf2-pf-pfm-juin-2012/giris.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="java-server-faces.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>1. Giriş - Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-giris" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Java Server Faces, PrimeFaces ve PrimeFaces Mobile&#39;a Pratik Bir Giriş" class="md-header__button md-logo" aria-label="Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Giriş
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Karanlık moda geç"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık moda geç" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Açık moda geç"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Açık moda geç" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/tr-jsf2-pf-pfm-juin-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Java Server Faces, PrimeFaces ve PrimeFaces Mobile&#39;a Pratik Bir Giriş" class="md-nav__button md-logo" aria-label="Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Java Server Faces, PrimeFaces ve PrimeFaces Mobile'a Pratik Bir Giriş
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/tr-jsf2-pf-pfm-juin-2012" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hoş geldiniz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Giriş
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="giris.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Giriş
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-presentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Présentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-daki-ornekler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. &#x27;daki örnekler
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kullanlan-araclar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. Kullanılan araçlar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.3. Kullanılan araçlar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-ide-netbeansin-kurulumu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.1. IDE NetBeans&#x27;in kurulumu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-eclipsein-ide-kurulumu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.2. Eclipse&#x27;in IDE Kurulumu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133-wampserver-kurulumu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.3. [WampServer] kurulumu
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="java-server-faces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Java Server Faces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama---01-rdvmedecins-jsf2-ejb.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Örnek uygulama – 01: rdvmedecins-jsf2-ejb
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama---02-rdvmedecins-jsf2-spring.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Örnek uygulama – 02: rdvmedecins-jsf2-spring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="primefaces-bilesen-kutuphanesine-giris.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. PrimeFaces bileşen kütüphanesine giriş
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama-03-rdvmedecins-pf-ejb.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Örnek uygulama-03: rdvmedecins-pf-ejb
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama-04-rdvmedecins-pf-spring.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Örnek uygulama-04: rdvmedecins-pf-spring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="primefaces-mobilea-giris.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Primefaces Mobile'a Giriş
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama-05-rdvmedecins-pfm-ejb.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Örnek uygulama 05: rdvmedecins-pfm-ejb
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ornek-uygulama-06-rdvmedecins-pfm-spring.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Örnek uygulama-06: rdvmedecins-pfm-spring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonuc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Sonuç
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="refheading1882601168461456" name="refheading1882601168461456" class="odt-bookmark-anchor"></span></p>
+<h1 id="1-giris">1. <span style="color: #365f91">Giriş</span></h1>
+<p><span id="refheading1433201675182081" name="refheading1433201675182081" class="odt-bookmark-anchor"></span></p>
+<h2 id="11-presentation">1.1. <span style="color: #4f81bd">Présentation</span></h2>
+<p>Bu belgenin PDF değeri |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQAuVywIcRCnSJCSuyGxOCqXAf7TPXih4v-N2WIIRov0Oik?e=AgqXDA">BURADA</a>|&#x27;tir.</p>
+<p>Bu belgedeki örnekler |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQDIQmVhvWyKQ5JeFVh6trHFAckJ1TSSPQwLuUisQ5O0r54?e=6zFykO">BURADA</a>| adresinde mevcuttur.</p>
+<p>Burada, örnekler yardımıyla </p>
+<ul>
+  <li><b>Java Server Faces 2 </b>(JSF2) çerçevesini tanıtmayı,
+  </li>
+  <li>JSF2 için <b>PrimeFaces</b> bileşen kütüphanesini, masaüstü ve mobil uygulamalar için tanıtmayı amaçlıyoruz.
+  </li>
+</ul>
+
+<p>Bu belge, esas olarak PrimeFaces ve [http://www.primefaces.org] bileşen kütüphaneleriyle ilgilenen öğrenciler ve geliştiricilere yöneliktir. Bu çerçeve, masaüstü uygulamalarına benzer bir görünüm ve davranışa sahip web uygulamaları oluşturmaya olanak tanıyan, AJAX özellikli onlarca bileşen ([http://www.primefaces.org/showcase/ui/home.jsf]) sunmaktadır. PrimeFaces, JSF2&#x27;e dayanmaktadır; bu nedenle öncelikle bu çerçeveyi tanıtmamız gerekmektedir. PrimeFaces ayrıca mobil cihazlara özel bileşenler de sunmaktadır. Bunları da ele alacağız.</p>
+<p>Konuyu örneklemek amacıyla, farklı ortamlarda bir randevu alma uygulaması geliştireceğiz:</p>
+<ol>
+  <li>Glassfish 3.1 sunucusunda JSF2 / EJB3 / JPA teknolojilerini kullanan klasik bir web uygulaması,
+  </li>
+  <li>PrimeFaces teknolojisiyle aynı uygulamanın AJAX uyumlu versiyonu,
+  </li>
+  <li>ve son olarak, PrimeFaces Mobile teknolojisini kullanan bir mobil sürüm.
+  </li>
+</ol>
+
+<p>Her sürüm oluşturulduğunda, bunu bir Tomcat 7 sunucusu üzerinde JSF2 / Spring / JPA ortamına taşıyacağız. Böylece altı adet EE Java uygulaması oluşturacağız.</p>
+<p>Bu belge, <strong>yalnızca bu uygulamaları derlemek için gerekli olan bilgileri</strong> içermektedir. Dolayısıyla, belgede kapsamlı bir bilgi aramamalıyız. Böyle bir şey bulamayacağız. Bu belge aynı zamanda bir iyi uygulamalar derlemesi de değildir. Deneyimli geliştiriciler, bazı şeyleri farklı şekilde yapabileceklerini düşünebilirler. Umarım bu belge, kötü uygulamaların bir derlemesi de değildir.</p>
+<p>JSF2 ve PrimeFaces konularını daha derinlemesine incelemek için aşağıdaki referans<span id="references" name="references" class="odt-bookmark-anchor"></span> adresleri kullanılabilir:</p>
+<ul>
+  <li><b>[ref1]: Java EE5 Eğitimi </b>[http://java.sun.com/javaee/5/docs/tutorial/doc/index.HTML], Java EE5&#x27;i keşfetmek için Sun referansı. Web teknolojisini ve özellikle JSF&#x27;i keşfetmek için II ve [Web Tier] bölümlerini okuyabilirsiniz. Öğreticideki örnekler indirilebilir. Bu örnekler, yüklenip çalıştırılabilen NetBeans projeleri biçimindedir,
+  </li>
+  <li><b>[ref2]: </b>David Geary ve Cay S. Horstmann’ın yazdığı <b>Core JavaServer Faces kitabı</b>, üçüncü baskı, Mc Graw-Hill yayınevi,
+  </li>
+  <li><b>[ref3]</b>: PrimeFaces [http://primefaces.googlecode.com/files/primefaces_users_guide_3_2.pdf] belgeleri,
+  </li>
+  <li><b>[ref4]</b>: PrimeFaces Mobile: [http://primefaces.googlecode.com/files/primefaces_mobile_users_guide_0_9_2.pdf] belgeleri.
+  </li>
+</ul>
+
+<p>Bazen, okuyucuya bu kitapla bir konuyu daha derinlemesine inceleyebileceğini belirtmek için [ref2]&#x27;e atıfta bulunacağız.</p>
+<p>Bu belge, mümkün olduğunca geniş bir kitle tarafından anlaşılabilir şekilde yazılmıştır. Anlamak için gerekli ön koşullar şunlardır:</p>
+<ul>
+  <li>Java diline ilişkin bilgi,
+  </li>
+  <li>Java geliştirme konusunda temel bilgiler EE.
+  </li>
+</ul>
+
+<p>[http://developpez.com] sitesinde bu önkoşullar için gerekli tüm kaynaklar bulunabilir. Bunların bir kısmı [http://tahe.developpez.com] sitesinde de mevcuttur:</p>
+<ul>
+  <li><b>[ref5]: </b><a href="https://stahe.github.io/tr-servlets-java-juin-2002/"><u><span style="color: #0563c1">Servletler ve JSP sayfaları ile JAVA&#x27;da WEB programlamaya giriş (2002)</span></u></a>: Java ile web programlamanın temellerini sunar: <b>servletler </b>ve <b>sayfalar JSP,</b>
+  </li>
+  <li><b>[ref6] : </b><a href="https://stahe.github.io/tr-java-web-mvc-mai-2006/"><u><span style="color: #0563c1">Örneklerle Java&#x27;da MVC Web Geliştirmenin Temelleri (2006)</span></u></a>: web uygulamalarının üç katmanlı mimarilerle geliştirilmesini önerir; bu mimarilerde web katmanı <b>MVC</b> tasarım modelini (Model, Görünüm, Denetleyici) uygular.
+  </li>
+  <li>[<b>ref7</b>]: <a href="https://stahe.github.io/tr-javaee-juin-2012/"><u><span style="color: #0563c1">NetBeans IDE ve GlassFish uygulama sunucusu ile Java EE&#x27;ye giriş (2012)</span></u></a>. Bu belge, <b>JSF 1 </b>ve <b>EJB3&#x27;i </b>keşfetmenizi sağlar.
+  </li>
+  <li>[<b>ref8</b>]: <a href="https://stahe.github.io/tr-jpa-juin-2007/"><u><span style="color: #0563c1">Uygulamalı Java 5 Kalıcılığı (2007)</span></u></a>. Bu belge, <b>JPA </b>(<b>Java Persistence API</b>) ile veri kalıcılığını keşfetmenizi sağlar.
+  </li>
+  <li>[<b>ref9</b>]: <a href="https://stahe.github.io/tr-webservice-netbeans-glassfish-fev-2009/"><u><span style="color: #0563c1">NetBeans 6.5 IDE ve Glassfish Java EE sunucusu ile bir Java EE web hizmeti oluşturma (2009)</span></u></a>. Bu belge, bir web hizmetinin oluşturulmasını incelemektedir. Bu belgede incelenen örnek uygulama, [<a href="https://stahe.github.io/tr-webservice-netbeans-glassfish-fev-2009/">ref9</a>]&#x27;ten alınmıştır.
+  </li>
+</ul>
+
+<p><span id="exemples-document" name="exemples-document" class="odt-bookmark-anchor"></span>
+<span id="dossier-exemples" name="dossier-exemples" class="odt-bookmark-anchor"></span>
+<span id="refheading1433221675182081" name="refheading1433221675182081" class="odt-bookmark-anchor"></span></p>
+<h2 id="12-daki-ornekler">1.2. <span style="color: #4f81bd">&#x27;daki örnekler</span></h2>
+<p>Bu belgedeki örnekler, hem NetBeans hem de Eclipse için Maven projeleri biçiminde URL ve [<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQDIQmVhvWyKQ5JeFVh6trHFAckJ1TSSPQwLuUisQ5O0r54?e=6zFykO">BURADA</a>] adreslerinde mevcuttur:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000DE000000E77F67D3C4.png" width="155" height="162" style="display:inline-block; margin:4px;width:4.11cm;height:4.279cm;" class="odt-zoomable" data-zoom-src="images/10000000000000DE000000E77F67D3C4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>NetBeans&#x27;te bir projeyi içe aktarmak için:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000068A0000023216723942.png" width="680" height="228" style="display:inline-block; margin:4px;width:17.997cm;height:6.041cm;" class="odt-zoomable" data-zoom-src="images/100000000000068A0000023216723942.png" /></td></tr></table>
+
+<ul>
+  <li>[1]&#x27;te bir proje açılır,
+  </li>
+  <li>[2]&#x27;te, dosya sisteminde açılacak projeyi seçin,
+  </li>
+  <li>[3]&#x27;te proje açılır.
+  </li>
+</ul>
+
+<p>Eclipse&#x27;te ise,</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004350000023E590AB225.png" width="539" height="287" style="display:inline-block; margin:4px;width:14.249cm;height:7.594cm;" class="odt-zoomable" data-zoom-src="images/10000000000004350000023E590AB225.png" /></td></tr></table>
+
+<ul>
+  <li>[1]&#x27;te bir proje içe aktarılır,
+  </li>
+  <li>[2]&#x27;te proje mevcut bir Maven projesidir,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000078900000214D7121E26.png" width="680" height="188" style="display:inline-block; margin:4px;width:17.997cm;height:4.962cm;" class="odt-zoomable" data-zoom-src="images/100000000000078900000214D7121E26.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000078F00000211ACAE7A90.png" width="680" height="186" style="display:inline-block; margin:4px;width:17.997cm;height:4.919cm;" class="odt-zoomable" data-zoom-src="images/100000000000078F00000211ACAE7A90.png" /></td></tr></table>
+
+<ul>
+  <li>[3]&#x27;te: dosya sisteminde belirtilir,
+  </li>
+  <li>[4]&#x27;te: Eclipse bunu bir Maven projesi olarak tanır,
+  </li>
+  <li>[5], içe aktarılan proje.
+  </li>
+</ul>
+
+<p><span id="refheading99551454977699" name="refheading99551454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="13-kullanlan-araclar">1.3. <span style="color: #4f81bd">Kullanılan araçlar</span></h2>
+<p>Bundan sonra (Mayıs 2012) şunları kullanıyoruz:</p>
+<ul>
+  <li>IDE (Entegre Geliştirme Ortamı) <b>NetBeans</b> 7.1.2 (URL [http://www.netbeans.org] adresinden indirilebilir),
+  </li>
+  <li>IDE Eclipse Indigo [http://www.eclipse.org/], özelleştirilmiş haliyle <b>SpringSource Tool Suite </b>(STS) [http://www.springsource.com/developer/sts],
+  </li>
+  <li><b>PrimeFaces</b>&#x27;in 3.2 sürümü, URL ve [http://primefaces.org/]&#x27;te mevcuttur,
+  </li>
+  <li><b>PrimeFaces Mobile</b>&#x27;ın 0.9.2 sürümü, URL ve [http://primefaces.org/]&#x27;te mevcuttur,
+  </li>
+  <li><b>WampServer </b>için SGBD, MySQL ve [http://www.wampserver.com/].
+  </li>
+</ul>
+
+<p><span id="refheading78364566070260" name="refheading78364566070260" class="odt-bookmark-anchor"></span></p>
+<h3 id="131-ide-netbeansin-kurulumu">1.3.1. <span style="color: #4f81bd">IDE NetBeans&#x27;in kurulumu</span></h3>
+<p>Burada, URL ve [http://netbeans.org/downloads/]&#x27;te bulunan NetBeans 7.1.2&#x27;nin kurulumunu anlatıyoruz.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002560000020F9DBDB580.png" width="419" height="369" style="display:inline-block; margin:4px;width:11.081cm;height:9.76cm;" class="odt-zoomable" data-zoom-src="images/10000000000002560000020F9DBDB580.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Yukarıdaki bağlantıdan, GlassFish 3.1.2 ve Apache Tomcat 7.0.22 sunucularını içeren Java sürümü EE&#x27;i indirebilirsiniz. İlki, EJB3 (Enterprise Java Bean) kullanarak EE Java uygulamaları geliştirmeye olanak tanır; diğeri ise EJB olmadan EE Java uygulamaları geliştirmeye olanak tanır. Bunun üzerine EJB&#x27;leri Spring [http://www.springsource.com/] çerçevesiyle değiştireceğiz.</p>
+<p>NetBeans yükleyicisi indirildikten sonra çalıştırılacaktır. Bunun için JDK (Java Development Kit) ve [http://www.oracle.com/technetwork/java/javase/overview/index.HTML] gereklidir. NetBeans 7.1.2&#x27;nin yanı sıra şunlar da kurulacaktır:</p>
+<ul>
+  <li>birim testleri için JUnit çerçeve programı,
+  </li>
+  <li>Glassfish 3.1.2 sunucusu,
+  </li>
+  <li>Tomcat 7.0.22 sunucusu.
+  </li>
+</ul>
+
+<p>Kurulum tamamlandıktan sonra NetBeans&#x27;i başlatın:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007220000021C4FE4ACE3.png" width="680" height="201" style="display:inline-block; margin:4px;width:17.997cm;height:5.322cm;" class="odt-zoomable" data-zoom-src="images/10000000000007220000021C4FE4ACE3.png" /></td></tr></table>
+
+<ul>
+  <li>[1]&#x27;te, NetBeans 7.1.2&#x27;de üç sekme bulunur:
+  </li>
+  <li>[Projects] sekmesi, açık NetBeans projelerini gösterir;
+  </li>
+  <li>[Files] sekmesi, açık NetBeans projelerini oluşturan çeşitli dosyaları gösterir;
+  </li>
+  <li>[Services] sekmesi, NetBeans projeleri tarafından kullanılan bir dizi aracı bir araya getirir;
+  </li>
+  <li>[2]&#x27;te [Services] sekmesi etkinleştirilir ve [3]&#x27;te [Servers] dalı etkinleştirilir,
+  </li>
+  <li>[4] komutuyla, Tomcat sunucusunu başlatarak kurulumun doğru yapıldığını kontrol ediyoruz,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000768000002351735BA3A.png" width="680" height="203" style="display:inline-block; margin:4px;width:17.997cm;height:5.362cm;" class="odt-zoomable" data-zoom-src="images/1000000000000768000002351735BA3A.png" /></td></tr></table>
+
+<ul>
+  <li>[6]&#x27;te, [Apache Tomcat] ve [5] sekmelerinde sunucunun doğru şekilde başlatıldığını kontrol edebiliriz,
+  </li>
+  <li>[7]&#x27;te Tomcat sunucusunu durduruyoruz,
+  </li>
+</ul>
+
+<p>Aynı şekilde Glassfish 3.1.2 sunucusunun doğru kurulduğunu da kontrol edebiliriz:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000076A0000022F67E74673.png" width="680" height="200" style="display:inline-block; margin:4px;width:17.997cm;height:5.3cm;" class="odt-zoomable" data-zoom-src="images/100000000000076A0000022F67E74673.png" /></td></tr></table>
+
+<ul>
+  <li>[8] komutuyla Glassfish sunucusunu başlatırız,
+  </li>
+  <li>[9] komutuyla sunucunun düzgün bir şekilde başlatıldığını kontrol ederiz,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000221000002170D8AF1BB.png" width="273" height="268" style="display:inline-block; margin:4px;width:7.211cm;height:7.078cm;" class="odt-zoomable" data-zoom-src="images/1000000000000221000002170D8AF1BB.png" /></td></tr></table>
+
+<ul>
+  <li>[10]&#x27;te sunucuyu durduruyoruz.
+  </li>
+</ul>
+
+<p>Artık çalışır durumda bir IDE&#x27;e sahibiz. Projeler oluşturmaya başlayabiliriz. Bu projelere göre, IDE&#x27;in çeşitli özelliklerini detaylı olarak ele alacağız.</p>
+<p>Şimdi IDE Eclipse&#x27;i kuracağız ve bu ortamda az önce indirdiğimiz Tomcat 7 ve Glassfish 3.1.2 sunucularını kaydedeceğiz. Bunun için bu iki sunucunun kurulum klasörlerini bilmemiz gerekiyor. Bu bilgileri her iki sunucunun özelliklerinde bulabiliriz:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000670000002C91250A8B5.png" width="680" height="294" style="display:inline-block; margin:4px;width:17.997cm;height:7.786cm;" class="odt-zoomable" data-zoom-src="images/1000000000000670000002C91250A8B5.png" /></td></tr></table>
+
+<ul>
+  <li>[1]&#x27;te Tomcat 7&#x27;nin kurulum klasörü,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000036A00000204F3716BDE.png" width="437" height="258" style="display:inline-block; margin:4px;width:11.562cm;height:6.826cm;" class="odt-zoomable" data-zoom-src="images/100000000000036A00000204F3716BDE.png" /></td></tr></table>
+
+<ul>
+  <li>ise [2], Glassfish sunucusunun etki alanı klasörüdür. Eclipse&#x27;teki Glassfish kaydında, yalnızca şu bilgiyi girmelisiniz: [D:\Programs\devjava\Glassfish\glassfish-3.1.2\glassfish].
+  </li>
+</ul>
+
+<p><span id="refheading78366566070260" name="refheading78366566070260" class="odt-bookmark-anchor"></span></p>
+<h3 id="132-eclipsein-ide-kurulumu">1.3.2. <span style="color: #4f81bd">Eclipse&#x27;in IDE Kurulumu</span></h3>
+<p>Eclipse, bu belgede kullanılan IDE sürümü olmasa da, yine de kurulumunu anlatacağız. Zira belgedeki örnekler, Eclipse için Maven projeleri biçiminde de sunulmaktadır. Eclipse, Maven ile önceden entegre olarak gelmez. Bunu yapmak için bir eklenti yüklemeniz gerekir. Temel Eclipse sürümünü yüklemek yerine, Spring çerçevesiyle ilgili birçok eklentinin yanı sıra önceden yüklenmiş bir Maven yapılandırmasına da sahip olan <strong>SpringSource Tool Suite</strong> [http://www.springsource.com/developer/sts]&#x27;i yükleyeceğiz.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006C40000032EEF303571.png" width="680" height="320" style="display:inline-block; margin:4px;width:17.997cm;height:8.458cm;" class="odt-zoomable" data-zoom-src="images/10000000000006C40000032EEF303571.png" /></td></tr></table>
+
+<ul>
+  <li><b>SpringSource Tool Suite</b> (STS) [1], STS [2A] [2B] sürümlerini indirmek için,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000073C000001845F031E1E.png" width="680" height="142" style="display:inline-block; margin:4px;width:17.997cm;height:3.769cm;" class="odt-zoomable" data-zoom-src="images/100000000000073C000001845F031E1E.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000082A000003701E1ABF62.png" width="680" height="286" style="display:inline-block; margin:4px;width:17.997cm;height:7.578cm;" class="odt-zoomable" data-zoom-src="images/100000000000082A000003701E1ABF62.png" /></td></tr></table>
+
+<ul>
+  <li>İndirilen dosya, [3A] ve [3B] dosya dizinlerini oluşturan bir yükleyicidir. [4]&#x27;te yürütülebilir dosya çalıştırılır,
+  </li>
+  <li>[5]&#x27;te, karşılama penceresi kapatıldıktan sonra IDE&#x27;in çalışma penceresi açılır. [6]&#x27;te, uygulama sunucuları penceresi görüntülenir,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000078E000003F138BD131F.png" width="680" height="355" style="display:inline-block; margin:4px;width:17.997cm;height:9.389cm;" class="odt-zoomable" data-zoom-src="images/100000000000078E000003F138BD131F.png" /></td></tr></table>
+
+<ul>
+  <li>[7]&#x27;te sunucu penceresi görüntülenir. Bir sunucu kaydedilmiştir. Bu, kullanmayacağımız bir VMware sunucusudur. [8]&#x27;te yeni sunucu ekleme sihirbazı çağrılır,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000061A000003A6519CD371.png" width="680" height="407" style="display:inline-block; margin:4px;width:17.997cm;height:10.76cm;" class="odt-zoomable" data-zoom-src="images/100000000000061A000003A6519CD371.png" /></td></tr></table>
+
+<ul>
+  <li>[9A]&#x27;te çeşitli sunucular önerilir. Apache Tomcat 7 sunucusunu kurmayı seçiyoruz ([9B]),
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007740000023649ED67E1.png" width="680" height="202" style="display:inline-block; margin:4px;width:17.997cm;height:5.338cm;" class="odt-zoomable" data-zoom-src="images/10000000000007740000023649ED67E1.png" /></td></tr></table>
+
+<ul>
+  <li>[10], NetBeans ile birlikte kurulan Tomcat 7 sunucusunun kurulum klasörünü belirleriz. Tomcat sunucunuz yoksa, [11] düğmesini kullanın,
+  </li>
+  <li>[12] düğmesini kullanın; Tomcat sunucusu [Servers] penceresinde görünür,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007C00000029E6F87BFF7.png" width="680" height="230" style="display:inline-block; margin:4px;width:17.997cm;height:6.077cm;" class="odt-zoomable" data-zoom-src="images/10000000000007C00000029E6F87BFF7.png" /></td></tr></table>
+
+<ul>
+  <li>[13]&#x27;te sunucuyu başlatırız,
+  </li>
+  <li>[14]&#x27;te sunucu çalışır durumda,
+  </li>
+  <li>[15]&#x27;te, sunucuyu durduruyoruz.
+  </li>
+</ul>
+
+<p>[Console] penceresinde, her şey yolunda giderse Tomcat&#x27;ten aşağıdaki günlükleri alırız:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span>
+<span class="normal"><a href="#__codelineno-0-14">14</a></span>
+<span class="normal"><a href="#__codelineno-0-15">15</a></span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span>
+<span class="normal"><a href="#__codelineno-0-17">17</a></span>
+<span class="normal"><a href="#__codelineno-0-18">18</a></span>
+<span class="normal"><a href="#__codelineno-0-19">19</a></span>
+<span class="normal"><a href="#__codelineno-0-20">20</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">51</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">core</span><span class="p">.</span><span class="n">AprLifecycleListener</span><span class="w"> </span><span class="k">init</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">The</span><span class="w"> </span><span class="n">APR</span><span class="w"> </span><span class="n">based</span><span class="w"> </span><span class="n">Apache</span><span class="w"> </span><span class="n">Tomcat</span><span class="w"> </span><span class="n">Native</span><span class="w"> </span><span class="n">library</span><span class="w"> </span><span class="n">which</span><span class="w"> </span><span class="k">allows</span><span class="w"> </span><span class="n">optimal</span><span class="w"> </span><span class="n">performance</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">production</span><span class="w"> </span><span class="n">environments</span><span class="w"> </span><span class="n">was</span><span class="w"> </span><span class="k">not</span><span class="w"> </span><span class="n">found</span><span class="w"> </span><span class="k">on</span><span class="w"> </span><span class="n">the</span><span class="w"> </span><span class="n">java</span><span class="p">.</span><span class="n">library</span><span class="p">.</span><span class="n">path</span><span class="p">:</span><span class="w"> </span><span class="p">...</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">55</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">coyote</span><span class="p">.</span><span class="n">AbstractProtocol</span><span class="w"> </span><span class="k">init</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Initializing</span><span class="w"> </span><span class="n">ProtocolHandler</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;http-bio-8080&quot;</span><span class="p">]</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">55</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">coyote</span><span class="p">.</span><span class="n">AbstractProtocol</span><span class="w"> </span><span class="k">init</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Initializing</span><span class="w"> </span><span class="n">ProtocolHandler</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;ajp-bio-8009&quot;</span><span class="p">]</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">55</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">startup</span><span class="p">.</span><span class="n">Catalina</span><span class="w"> </span><span class="n">load</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Initialization</span><span class="w"> </span><span class="n">processed</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">4527</span><span class="w"> </span><span class="n">ms</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">55</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">core</span><span class="p">.</span><span class="n">StandardService</span><span class="w"> </span><span class="n">startInternal</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Démarrage</span><span class="w"> </span><span class="n">du</span><span class="w"> </span><span class="n">service</span><span class="w"> </span><span class="n">Catalina</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">55</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">core</span><span class="p">.</span><span class="n">StandardEngine</span><span class="w"> </span><span class="n">startInternal</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Starting</span><span class="w"> </span><span class="n">Servlet</span><span class="w"> </span><span class="n">Engine</span><span class="p">:</span><span class="w"> </span><span class="n">Apache</span><span class="w"> </span><span class="n">Tomcat</span><span class="o">/</span><span class="mf">7.0.22</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">57</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">util</span><span class="p">.</span><span class="n">SessionIdGenerator</span><span class="w"> </span><span class="n">createSecureRandom</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Creation</span><span class="w"> </span><span class="n">of</span><span class="w"> </span><span class="n">SecureRandom</span><span class="w"> </span><span class="n">instance</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">session</span><span class="w"> </span><span class="n">ID</span><span class="w"> </span><span class="n">generation</span><span class="w"> </span><span class="k">using</span><span class="w"> </span><span class="err">[</span><span class="nn">SHA1PRNG</span><span class="p">]</span><span class="w"> </span><span class="n">took</span><span class="w"> </span><span class="p">[</span><span class="mi">218</span><span class="p">]</span><span class="w"> </span><span class="n">milliseconds</span><span class="p">.</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">57</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">coyote</span><span class="p">.</span><span class="n">AbstractProtocol</span><span class="w"> </span><span class="n">start</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Starting</span><span class="w"> </span><span class="n">ProtocolHandler</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;http-bio-8080&quot;</span><span class="p">]</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">57</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">coyote</span><span class="p">.</span><span class="n">AbstractProtocol</span><span class="w"> </span><span class="n">start</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Starting</span><span class="w"> </span><span class="n">ProtocolHandler</span><span class="w"> </span><span class="p">[</span><span class="s">&quot;ajp-bio-8009&quot;</span><span class="p">]</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="n">mai</span><span class="w"> </span><span class="mi">26</span><span class="p">,</span><span class="w"> </span><span class="mi">2012</span><span class="w"> </span><span class="mi">8</span><span class="p">:</span><span class="mi">56</span><span class="p">:</span><span class="mi">57</span><span class="w"> </span><span class="n">AM</span><span class="w"> </span><span class="n">org</span><span class="p">.</span><span class="n">apache</span><span class="p">.</span><span class="n">catalina</span><span class="p">.</span><span class="n">startup</span><span class="p">.</span><span class="n">Catalina</span><span class="w"> </span><span class="n">start</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20"></a><span class="n">Infos</span><span class="p">:</span><span class="w"> </span><span class="n">Server</span><span class="w"> </span><span class="n">startup</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="mi">2252</span><span class="w"> </span><span class="n">ms</span>
+</code></pre></div></td></tr></table></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000072E000001D13083DF14.png" width="680" height="172" style="display:inline-block; margin:4px;width:17.997cm;height:4.553cm;" class="odt-zoomable" data-zoom-src="images/100000000000072E000001D13083DF14.png" /></td></tr></table>
+
+<ul>
+  <li>Yine [Servers] penceresinde, [16] adlı yeni bir sunucu eklenir,
+  </li>
+  <li>[17]&#x27;te Glassfish sunucusu önerilmez;
+  </li>
+  <li>bu durumda [18] bağlantısını kullanıyoruz,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007A6000001F3BF2CF4D1.png" width="680" height="173" style="display:inline-block; margin:4px;width:17.997cm;height:4.586cm;" class="odt-zoomable" data-zoom-src="images/10000000000007A6000001F3BF2CF4D1.png" /></td></tr></table>
+
+<ul>
+  <li>[19]&#x27;te, Glassfish sunucusu için bir adaptör eklemeyi seçiyoruz,
+  </li>
+  <li>bu indirildikten sonra [Servers] penceresine geri dönülür ve yeni bir sunucu eklenir,
+  </li>
+  <li>bu sefer [21]&#x27;te Glassfish sunucuları önerilir,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B3000002BAEC0852D5.png" width="680" height="241" style="display:inline-block; margin:4px;width:17.997cm;height:6.373cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B3000002BAEC0852D5.png" /></td></tr></table>
+
+<ul>
+  <li>[22] penceresinde, NetBeans ile indirilen Glassfish 3.1.2 sunucusunu seçiyoruz,
+  </li>
+  <li>[23]&#x27;te, Glassfish 3.1.2&#x27;nin kurulum klasörünü belirleyin ([24]&#x27;te belirtilen yola dikkat edin),
+  </li>
+  <li>Glassfish sunucunuz yoksa [25] düğmesini kullanın,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B40000016A98589663.png" width="680" height="125" style="display:inline-block; margin:4px;width:17.997cm;height:3.302cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B40000016A98589663.png" /></td></tr></table>
+
+<ul>
+  <li>[26] adımında, sihirbaz Glassfish sunucusunun yönetici şifresini sorar. İlk kurulumda bu şifre normalde <i>adminadmin&#x27;tir</i>,
+  </li>
+  <li>sihirbaz tamamlandığında, [Servers] penceresinde Glassfish sunucusu [27],
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B90000027830BBA770.png" width="680" height="217" style="display:inline-block; margin:4px;width:17.997cm;height:5.752cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B90000027830BBA770.png" /></td></tr></table>
+
+<ul>
+  <li>[28]&#x27;te, onu başlatırız,
+  </li>
+  <li>[29]&#x27;te bir sorun ortaya çıkabilir. Bu, kurulum sırasında girilen bilgilere bağlıdır. Glassfish, JDK (Java Development Kit) gerektirir, JRE (Java Runtime Environment) değil,
+  </li>
+  <li>Glassfish sunucusunun özelliklerine erişmek için, [Servers] penceresinde üzerine çift tıklayın,
+  </li>
+  <li>[20] penceresi açılır; burada [Runtime Environment] bağlantısını takip edin,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000746000001EDA6246AE7.png" width="680" height="180" style="display:inline-block; margin:4px;width:17.997cm;height:4.764cm;" class="odt-zoomable" data-zoom-src="images/1000000000000746000001EDA6246AE7.png" /></td></tr></table>
+
+<ul>
+  <li>[31]&#x27;te, varsayılan olarak kullanılan JRE&#x27;i bir JDK ile değiştireceğiz. Bunun için [32] bağlantısını kullanırız,
+  </li>
+  <li>[33]&#x27;te, makineye yüklü olan JRE&#x27;leri,
+  </li>
+  <li>[34]&#x27;te ise bir tane daha eklenir,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000705000001A097CC1980.png" width="680" height="157" style="display:inline-block; margin:4px;width:17.997cm;height:4.165cm;" class="odt-zoomable" data-zoom-src="images/1000000000000705000001A097CC1980.png" /></td></tr></table>
+
+<ul>
+  <li>[35]&#x27;e, [Standard VM]&#x27;i (Sanal Makine) seçin,
+  </li>
+  <li>[36]&#x27;te, JDK (&gt;=1.6) seçilir,
+  </li>
+  <li>[37]&#x27;te, yeni JRE&#x27;e verilen ad,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007B600000254AE452154.png" width="680" height="205" style="display:inline-block; margin:4px;width:17.997cm;height:5.433cm;" class="odt-zoomable" data-zoom-src="images/10000000000007B600000254AE452154.png" /></td></tr></table>
+
+<ul>
+  <li>Glassfish için JRE seçeneğine geri döndüğümüzde, [38] olarak bildirilen yeni JRE&#x27;i seçiyoruz,
+  </li>
+  <li>kurulum sihirbazı tamamlandıktan sonra, [Glassfish] ve [39]&#x27;i yeniden başlatıyoruz,
+  </li>
+  <li>[40]&#x27;te başlatılır,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007BB000001A81F0AF8A3.png" width="680" height="146" style="display:inline-block; margin:4px;width:17.997cm;height:3.854cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BB000001A81F0AF8A3.png" /></td></tr></table>
+
+<ul>
+  <li>[41]&#x27;te sunucu dizin yapısı,
+  </li>
+  <li>[42]&#x27;e, Glassfish günlüklerine erişilir:
+  </li>
+</ul>
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-1-10">10</a></span>
+<span class="normal"><a href="#__codelineno-1-11">11</a></span>
+<span class="normal"><a href="#__codelineno-1-12">12</a></span>
+<span class="normal"><a href="#__codelineno-1-13">13</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>...
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a>Infos: Running GlassFish Version: GlassFish Server Open Source Edition 3.1.2 (build 23)
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a>Infos: Grizzly Framework 1.9.46 started in: 125ms - bound to [0.0.0.0:7676]
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a>Infos: Grizzly Framework 1.9.46 started in: 125ms - bound to [0.0.0.0:3700]
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a>Infos: Grizzly Framework 1.9.46 started in: 188ms - bound to [0.0.0.0:8080]
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a>Infos: Grizzly Framework 1.9.46 started in: 141ms - bound to [0.0.0.0:4848]
+<a id="__codelineno-1-8" name="__codelineno-1-8"></a>Infos: Grizzly Framework 1.9.46 started in: 141ms - bound to [0.0.0.0:8181]
+<a id="__codelineno-1-9" name="__codelineno-1-9"></a>Infos: Registered org.glassfish.ha.store.adapter.cache.ShoalBackingStoreProxy for persistence-type = replicated in BackingStoreFactoryRegistry
+<a id="__codelineno-1-10" name="__codelineno-1-10"></a>
+<a id="__codelineno-1-11" name="__codelineno-1-11"></a>Infos: GlassFish Server Open Source Edition 3.1.2 (23) heure de démarrage : Felix (13 790 ms), services de démarrage (2 028 ms), total (15 818 ms)
+<a id="__codelineno-1-12" name="__codelineno-1-12"></a>
+<a id="__codelineno-1-13" name="__codelineno-1-13"></a>Infos: JMX005: JMXStartupService had Started JMXConnector on JMXService URL service:jmx:rmi://Gportpers3.ad.univ-angers.fr:8686/jndi/rmi://Gportpers3.ad.univ-angers.fr:8686/jmxrmi
+</code></pre></div></td></tr></table></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000285000001F32C78F518.png" width="323" height="250" style="display:inline-block; margin:4px;width:8.534cm;height:6.602cm;" class="odt-zoomable" data-zoom-src="images/1000000000000285000001F32C78F518.png" /></td></tr></table>
+
+<ul>
+  <li>[43] ile Glassfish sunucusunu durduruyoruz.
+  </li>
+</ul>
+
+<p><span id="refheading78368566070260" name="refheading78368566070260" class="odt-bookmark-anchor"></span>
+<span id="wampserver" name="wampserver" class="odt-bookmark-anchor"></span></p>
+<h3 id="133-wampserver-kurulumu">1.3.3. <span style="color: #4f81bd">[WampServer] kurulumu</span></h3>
+<p>[WampServer], bir Windows makinesinde PHP / MySQL / Apache üzerinde geliştirme yapmak için kullanılan bir yazılım paketidir. Bunu yalnızca SGBD ve MySQL için kullanacağız.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000079000000289216D1732.png" width="680" height="228" style="display:inline-block; margin:4px;width:17.997cm;height:6.033cm;" class="odt-zoomable" data-zoom-src="images/100000000000079000000289216D1732.png" /></td></tr></table>
+
+<ul>
+  <li>[WampServer] [1] sitesinden uygun sürümü seçin [2],
+  </li>
+  <li>İndirilen dosya bir kurulum programıdır. Kurulum sırasında çeşitli bilgiler istenir. Bu bilgiler MySQL ile ilgili değildir. Dolayısıyla bu bilgileri göz ardı edebilirsiniz. Kurulumun sonunda [3] penceresi görüntülenir. [WampServer]&#x27;i çalıştırın,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000035B000002A71AD9FCA1.png" width="430" height="340" style="display:inline-block; margin:4px;width:11.365cm;height:8.983cm;" class="odt-zoomable" data-zoom-src="images/100000000000035B000002A71AD9FCA1.png" /></td></tr></table>
+
+<ul>
+  <li>[4]&#x27;e dönüştürülür; [WampServer] simgesi, ekranın sağ alt köşesindeki görev çubuğuna yerleştirilir; [4],
+  </li>
+  <li>üzerine tıklandığında [5] menüsü görüntülenir. Bu menü, Apache sunucusunu ve SGBD ile MySQL&#x27;i yönetmeye olanak tanır. Bunu yönetmek için [PhpPmyAdmin] seçeneğini kullanırız;
+  </li>
+  <li>böylece aşağıdaki pencere açılır,
+  </li>
+</ul>
+
+<p><img src="images/10000000000003C600000186DE03B7E4.png" width="670" height="270" style="width:17.729cm;height:7.156cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003C600000186DE03B7E4.png" /></p>
+<p>[PhpMyAdmin]&#x27;in kullanımı hakkında fazla ayrıntıya girmeyeceğiz. Sadece bu öğreticideki örnek uygulamanın veritabanını oluşturmak için nasıl kullanılacağını göstereceğiz.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        <strong>Serge Tahé</strong> tarafından yazılan bu kurs-eğitim kılavuzu, aşağıdaki koşullar altında kamuoyuna sunulmaktadır:
+        <em>Creative Commons Atıf – Ticari Olmayan Kullanım –
+        Aynı Şekilde Paylaş 3.0 Değiştirilemez</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
